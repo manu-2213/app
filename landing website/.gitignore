@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.venv/
+.env
+registrations.csv
+send_team_emails.py
